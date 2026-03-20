@@ -21,14 +21,12 @@ SECRET_KEY = os.environ.get('SECRET_KEY', default='your secret key')
 # Quick-start development settings - unsuitable for production
 # See https://docs.djangoproject.com/en/6.0/howto/deployment/checklist/
 
-# SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = 'django-insecure-#bf9&@w$gk0^j5dksa#f3%%d!o028lx_ip_nmk_3&p5e20*gqn'
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 DEBUG = 'RENDER' not in os.environ
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['localhost', '127.0.0.1']
 
 RENDER_EXTERNAL_HOSTNAME = os.environ.get('RENDER_EXTERNAL_HOSTNAME')
 if RENDER_EXTERNAL_HOSTNAME:
